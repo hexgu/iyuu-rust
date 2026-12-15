@@ -2,8 +2,10 @@
 
 # IYUU Reseed
 
-**用 IYUU 开放 API 做 PT 自动辅种：Rust 服务端 + Vue 控制台，一个容器、一个 SQLite 文件就是全部状态。**
+**使用 Rust 实现的低占用、美观的一站式种子管理系统**
 
+ IYUU 开放 API 做 PT 自动辅种：Rust 服务端 + Vue 控制台，一个容器、一个 SQLite 文件就是全部状态。
+ 
 [![CI](https://github.com/hexgu/iyuu-rust/actions/workflows/ci.yml/badge.svg)](https://github.com/hexgu/iyuu-rust/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.4.8-blue.svg)](CHANGELOG.md)
@@ -23,13 +25,8 @@
 >
 > 本项目**不是** IYUU（iyuu.cn）的官方客户端，只是通过它公开的 API 查询辅种数据，与
 > IYUU 没有任何隶属、合作或代理关系。
->
-> - **账号与会员售后归 IYUU**：Token、会员开通续费、额度策略、接口变更、站点绑定失败，都由 IYUU 官方负责。
-> - **不代收费用**：程序里出现的会员入口只跳转 IYUU 官方页面，本项目不卖会员、不代开通、不拿分成。
-> - **不保证接口长期可用**：IYUU 的限流与权益可能随时调整，由此造成的查询失败、额度不足或账号受限，本项目不承担连带责任。
-> - 辅种受各 PT 站规则约束，H&R、分享率、允许辅种的资源类型请自行确认。
->
-> 会员权益与价格以 [IYUU 官方会员中心](https://iyuu.cn/app/user/member) 为准。
+> 
+> 欢迎大家前往 [IYUU 官方会员中心](https://iyuu.cn/app/user/member) 购买相关服务支持 IYUU ！
 
 ---
 
